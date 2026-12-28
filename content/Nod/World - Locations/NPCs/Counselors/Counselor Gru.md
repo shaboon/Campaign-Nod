@@ -10,7 +10,8 @@
 **Relationships:** 
 
 ***
-**Pronouns:** 
+
+**Pronouns:** He / Him
 **Sex:**
 **Gender:**
 

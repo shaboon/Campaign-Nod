@@ -1,20 +1,22 @@
 #Character
 ***
 
-**Name:** 
+**Name:** Yae Armarae
 
-**Race:**
+**Race:** Pheasant
 
-**Class:** 
+**Class:** Wizard
 
 **Relationships:** 
+Kayde
 
 ***
-**Pronouns:** 
-**Sex:**
-**Gender:**
 
-**Sexual Orientation:**
+**Pronouns:** She / Her
+**Sex:** Female
+**Gender:** Female
+
+**Sexual Orientation:** Lesbian / Gay
 
 ***
 

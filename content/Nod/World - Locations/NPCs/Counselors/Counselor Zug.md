@@ -10,17 +10,20 @@
 **Relationships:** 
 
 ***
-**Pronouns:** 
+
+**Pronouns:** He / Him
 **Sex:**
 **Gender:**
 
-**Sexual Orientation:**
+**Sexual Orientation:** Asexual
 
 ***
 
-**Home Region:**
-**Hometown:** 
+**Home Region:** Central Wood
+**Hometown:** Heartwood
 
 ***
 
 **Background:**
+
+One of the newly appointed counselors, Zug has shown a history of favoring trade.

@@ -5,7 +5,7 @@ Name:
 
 Race: Crested Gecko
 
-Class: Guard
+Class: Fighter - Guard
 
 Relationships:
 [[Gilfry]] | Partner
@@ -23,3 +23,4 @@ Hometown: ???
 ***
 
 Background:
+Ex-Guard, now wandering soldier that serves the public

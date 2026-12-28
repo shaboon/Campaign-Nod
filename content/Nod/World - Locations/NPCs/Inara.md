@@ -1,4 +1,4 @@
-#Character #Weasel 
+#Character #Weasel #Infected/Diseased 
 ***
 
 **Name:** Inara
@@ -28,3 +28,4 @@ Straight
 ***
 
 **Background:**
+Loyal Member of the weasel

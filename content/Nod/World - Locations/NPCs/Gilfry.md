@@ -5,7 +5,7 @@ Name:
 
 Race: Girdled Lizard
 
-Class: Guard
+Class: Fighter - Guard
 
 Relationships:
 [[Lyl]] | Partner
@@ -23,3 +23,4 @@ Hometown:
 ***
 
 Background:
+Ex-Guard, now wandering soldier that serves the public

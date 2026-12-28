@@ -27,3 +27,7 @@
 
 **Background:**
 Missing
+
+Suspected to be in Heartwood as a test subject.
+
+Implications seem to lean to body modification or transmutation.
